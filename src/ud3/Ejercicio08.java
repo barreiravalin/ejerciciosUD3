@@ -2,7 +2,7 @@ package ud3;
 
 import java.util.Scanner;
 
-public class Ejercicio8 {
+public class Ejercicio08 {
 
     private static int getNumeroDigitos(int n){
 //        String cadena = String.valueOf(n);

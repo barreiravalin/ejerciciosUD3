@@ -2,7 +2,7 @@ package ud3;
 
 import java.util.Scanner;
 
-public class Ejercicio5 {
+public class Ejercicio05 {
 
     private static boolean esVocal(char letra){
         letra = Character.toLowerCase(letra);

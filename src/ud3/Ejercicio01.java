@@ -2,7 +2,7 @@ package ud3;
 
 import java.util.Scanner;
 
-public class Ejercicio1 {
+public class Ejercicio01 {
 
     private static boolean añoBisiesto(int año){
         return (año % 400 == 0) || (año % 4 == 0 && año % 100 != 0);

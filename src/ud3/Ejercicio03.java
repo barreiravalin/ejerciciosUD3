@@ -2,7 +2,7 @@ package ud3;
 
 import java.util.Scanner;
 
-public class Ejercicio3 {
+public class Ejercicio03 {
 
     private static boolean esTriangulo(int a, int b, int c){
         return a + b > c &&
